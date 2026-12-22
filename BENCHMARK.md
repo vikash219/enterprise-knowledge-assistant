@@ -13,3 +13,7 @@
 **Excluded:** questions marked impossible in SQuAD are impossible relative to their original paragraph, not necessarily relative to the full corpus. Consequently no global no-answer accuracy, hallucination rate or answer correctness claim is made.
 
 No model training or threshold tuning on the evaluated sample. The zero logit cutoff is a heuristic. `verify_report.py` checks the saved per-query counts and metrics; full model reproduction requires downloading the exact data and model revisions described in README.
+
+## Observed results
+
+The baseline found the gold passage for 224/240 queries (93.33%). The adaptive agent found it for 200/240 (83.33%), returned evidence for 204/240 (85%), and abstained for the other 36. Conditional gold hit was 200/204 (98.04%); 39 semantic retries occurred. All 240 explicit wrong-role scoped requests were denied and no unauthorized citation was observed. Median baseline latency was 11.99 ms versus 1278.31 ms for the agent. The more selective policy reduces coverage and incurs substantial compute overhead. It is not a superior retrieval system on this metric. Model and dataset hashes are recorded; query-level metrics were reconciled independently of the inference loop.

@@ -6,19 +6,37 @@ The agent chooses retrieval and verification tools from the current state, retri
 
 [Interactive benchmark dashboard](https://vikash219.github.io/enterprise-knowledge-assistant/) · [Benchmark protocol](BENCHMARK.md) · [Raw results](benchmark_report.json)
 
+## Measured results
+
+Public SQuAD 2.0 development corpus: **1,204 passages**, **240 fixed answerable queries**. See the complete raw report and reproducible protocol above.
+
+| Metric | Observed result |
+|---|---:|
+| Authorized BM25 gold passage hit@5 | 93.33% (224/240) |
+| Adaptive agent gold passage hit@5 | 83.33% (200/240) |
+| Agent evidence return rate | 85.00% (204/240) |
+| Gold passage hit when evidence returned | 98.04% (200/204) |
+| Semantic retries | 39/240 |
+| Out-of-role scoped requests denied | 240/240 |
+| Unauthorized citations observed | 0 |
+| Median CPU response time (excluding indexing) | 1278.31 ms |
+
+The baseline has higher overall coverage (93.33% versus 83.33%). The agent abstained on 36 queries and returned evidence on 204, of which 200 contained the gold paragraph. This is a coverage/selectivity trade-off, not a superiority claim. All 11 unit tests passed locally; independently reconciled all 240 recorded query rows. This measures gold passage retrieval, not answer correctness, and the access roles are synthetic.
+
 ## Architecture
 
-~~~mermaid
-flowchart TD
-    A[Query + trusted role] --> B{Authorized scope?}
-    B -->|No| X[Denied]
-    B -->|Yes| L[Lexical search]
-    L --> V[Neural evidence verification]
-    V --> D{Evidence sufficient?}
-    D -->|Yes| E[Exact source citations + trace]
-    D -->|No, retry available| S[Semantic search]
-    S --> V
-    D -->|No, budget exhausted| Y[Abstain]
+~~~text
+Query + trusted role
+        |
+   Authorization ---- denied ---> DENIED
+        |
+  Lexical retrieval
+        |
+  Neural verification <--- Semantic retry (weak evidence)
+        |
+   Evidence sufficient?
+        | yes                      | no / budget exhausted
+   Source passages + trace      ABSTAIN
 ~~~
 
 - **Tool-using adaptive agent:** state-driven policy with bounded iterations, retrieval, retry, verification and terminal decisions.
