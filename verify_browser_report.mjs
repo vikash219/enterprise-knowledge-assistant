@@ -1,0 +1,6 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import crypto from 'node:crypto';
+const b=fs.readFileSync('corpus.json'),c=JSON.parse(b),p=JSON.parse(fs.readFileSync('browser_report.json'));
+assert.equal(p.corpus_sha256,crypto.createHash('sha256').update(b).digest('hex'));assert.equal(p.sample,c.queries.length);assert.equal(new Set(c.documents.map(d=>d.id)).size,c.documents.length);for(const d of c.documents)assert.equal(d.sha256,crypto.createHash('sha256').update(d.text).digest('hex'));
+for(const [k,expected] of Object.entries({gold_hit:p.rows.filter(r=>r.hit).length,answer_span_contained:p.rows.filter(r=>r.contained).length,evidence:p.rows.filter(r=>r.status==='EVIDENCE').length,retry:p.rows.filter(r=>r.retry).length,denied:p.rows.filter(r=>r.denied).length,leaks:p.rows.reduce((s,r)=>s+r.leaks,0)}))assert.equal(p.metrics[k],expected);
+for(const f of ['model_report.json','model_freeform_report.json']){const r=JSON.parse(fs.readFileSync(f));assert.equal(r.rows.length,r.sample);assert.equal(r.metrics.goldHit,r.rows.filter(x=>x.hit).length);assert.equal(r.metrics.validDecisions,r.rows.filter(x=>['ANSWER','RETRY','ABSTAIN'].includes(x.decision)).length);assert.equal(r.metrics.validatedAnswers,r.rows.filter(x=>x.answerValidated).length)}
+console.log('Verified corpus fingerprints, browser report and both model experiments.');

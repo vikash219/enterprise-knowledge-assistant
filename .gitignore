@@ -4,3 +4,5 @@ __pycache__/
 models/
 squad-dev-v2.json
 benchmark.log
+node_modules/
+model/

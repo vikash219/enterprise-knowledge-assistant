@@ -1,0 +1,1 @@
+{"name":"enterprise-knowledge-assistant","private":true,"type":"module","scripts":{"benchmark":"node browser_benchmark.mjs","test":"node --test browser_agent.test.mjs","model:benchmark":"node model_benchmark.mjs"},"dependencies":{"@huggingface/transformers":"3.8.1"}}

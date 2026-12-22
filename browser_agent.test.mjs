@@ -1,0 +1,12 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {SearchIndex,runAgent} from './browser_agent.mjs';
+const docs=[{id:'1',title:'France',role:'team-0',text:'Paris is the capital of France.',sha256:'demo'},{id:'2',title:'Germany',role:'team-1',text:'Berlin is the capital of Germany.',sha256:'demo'}],index=new SearchIndex(docs);
+test('authorized question returns exact citation',async()=>{const r=await runAgent(index,{question:'capital of France',role:'team-0'});assert.equal(r.status,'EVIDENCE');assert.equal(r.citations[0].id,'1');assert.ok(docs[0].text.includes(r.answer))});
+test('explicit wrong role scope is denied before retrieval',async()=>{const r=await runAgent(index,{question:'capital',role:'team-1',scope:'France'});assert.equal(r.status,'DENIED');assert.equal(r.trace.length,1);assert.equal(r.citations.length,0)});
+test('unrelated question abstains after retry',async()=>{const r=await runAgent(index,{question:'xyzzzzzz unicorns',role:'team-0'});assert.equal(r.status,'ABSTAIN');assert.ok(r.trace.some(t=>t.action==='Character-ngram retry'))});
+test('unknown role denied',async()=>assert.equal((await runAgent(index,{question:'capital',role:'admin'})).status,'DENIED'));
+test('untrusted planner cannot bypass evidence gate',async()=>assert.equal((await runAgent(index,{question:'xyzzzzzz',role:'team-0',planner:{name:'test',plan:async()=> 'ANSWER'}})).status,'ABSTAIN'));
+test('unsupported generated answer rejected',async()=>{const r=await runAgent(index,{question:'capital France',role:'team-0',planner:{name:'test',plan:async()=> 'ANSWER',answer:async()=>({text:'Berlin',method:'test'})}});assert.equal(r.model.answerValidated,false);assert.ok(docs[0].text.includes(r.answer))});
+test('exact model extraction accepted',async()=>{const r=await runAgent(index,{question:'capital France',role:'team-0',planner:{name:'test',plan:async()=> 'ANSWER',answer:async()=>({text:'Paris',method:'test'})}});assert.equal(r.model.answerValidated,true);assert.equal(r.answer,'Paris')});
+test('empty input rejected',async()=>assert.rejects(runAgent(index,{question:'',role:'team-0'})));

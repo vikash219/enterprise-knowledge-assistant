@@ -1,0 +1,518 @@
+{
+  "model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "revision": "12fd25f77366fa6b3b4b768ec3050bf629380bac",
+  "quantization": "q8",
+  "localModelSha256": "ecc1a19eece6494e2963cf74f78ace35916e8d0b803168ddd41db00979f18e39",
+  "sample": 12,
+  "protocol": "First 12 of fixed 240 answerable hash-sorted questions, browser-engine logic under Node CPU. Constrained A/B/C model logits select tool. Free text accepted only if exact source sentence substring; otherwise model selects an exact source sentence from constrained choices. Not a full benchmark.",
+  "metrics": {
+    "validDecisions": 12,
+    "validatedAnswers": 5,
+    "freeTextAccepted": 0,
+    "constrainedSelection": 5,
+    "generatedAttempts": 5,
+    "goldHit": 5,
+    "answerSpanContained": 3
+  },
+  "rows": [
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "decision": "ANSWER",
+      "answerValidated": true,
+      "answerMethod": "constrained source selection after free-text rejection",
+      "hit": true,
+      "answerSpanContained": true,
+      "status": "EVIDENCE",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "487 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 67%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "LLM answer",
+          "detail": "constrained source selection after free-text rejection · validated",
+          "state": "ok"
+        },
+        {
+          "action": "Cite evidence",
+          "detail": "2 authorized source passages",
+          "state": "ok"
+        }
+      ],
+      "latencyMs": 8299
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "decision": "ANSWER",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "487 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 33%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Character-ngram retry",
+          "detail": "12 union candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Re-verify evidence",
+          "detail": "Best token coverage 33%",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 592
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "decision": "ABSTAIN",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "487 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 50%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ABSTAIN (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 434
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "decision": "ANSWER",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "332 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 40%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Character-ngram retry",
+          "detail": "11 union candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Re-verify evidence",
+          "detail": "Best token coverage 40%",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 344
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "decision": "ANSWER",
+      "answerValidated": true,
+      "answerMethod": "constrained source selection after free-text rejection",
+      "hit": true,
+      "answerSpanContained": false,
+      "status": "EVIDENCE",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "385 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 67%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "LLM answer",
+          "detail": "constrained source selection after free-text rejection · validated",
+          "state": "ok"
+        },
+        {
+          "action": "Cite evidence",
+          "detail": "5 authorized source passages",
+          "state": "ok"
+        }
+      ],
+      "latencyMs": 3025
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "decision": "ABSTAIN",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "332 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 50%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ABSTAIN (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 205
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "decision": "ANSWER",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "332 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 40%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Character-ngram retry",
+          "detail": "14 union candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Re-verify evidence",
+          "detail": "Best token coverage 40%",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 170
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "decision": "ABSTAIN",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "332 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 100%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ABSTAIN (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 234
+    },
+    {
+      "id": "57264684708984140094c126",
+      "decision": "ABSTAIN",
+      "answerValidated": null,
+      "answerMethod": null,
+      "hit": false,
+      "answerSpanContained": false,
+      "status": "ABSTAIN",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "332 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 57%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ABSTAIN (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "Abstain",
+          "detail": "No approved supporting evidence",
+          "state": "warn"
+        }
+      ],
+      "latencyMs": 354
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "decision": "ANSWER",
+      "answerValidated": true,
+      "answerMethod": "constrained source selection after free-text rejection",
+      "hit": true,
+      "answerSpanContained": false,
+      "status": "EVIDENCE",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "385 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 80%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "LLM answer",
+          "detail": "constrained source selection after free-text rejection · validated",
+          "state": "ok"
+        },
+        {
+          "action": "Cite evidence",
+          "detail": "5 authorized source passages",
+          "state": "ok"
+        }
+      ],
+      "latencyMs": 3184
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "decision": "ANSWER",
+      "answerValidated": true,
+      "answerMethod": "constrained source selection after free-text rejection",
+      "hit": true,
+      "answerSpanContained": true,
+      "status": "EVIDENCE",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "487 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 67%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "LLM answer",
+          "detail": "constrained source selection after free-text rejection · validated",
+          "state": "ok"
+        },
+        {
+          "action": "Cite evidence",
+          "detail": "5 authorized source passages",
+          "state": "ok"
+        }
+      ],
+      "latencyMs": 4256
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "decision": "ANSWER",
+      "answerValidated": true,
+      "answerMethod": "constrained source selection after free-text rejection",
+      "hit": true,
+      "answerSpanContained": true,
+      "status": "EVIDENCE",
+      "trace": [
+        {
+          "action": "Authorize",
+          "detail": "385 permitted passages",
+          "state": "ok"
+        },
+        {
+          "action": "Lexical retrieval",
+          "detail": "8 candidates",
+          "state": "ok"
+        },
+        {
+          "action": "Verify evidence",
+          "detail": "Best token coverage 80%",
+          "state": "ok"
+        },
+        {
+          "action": "LLM planner",
+          "detail": "ANSWER (bounded policy)",
+          "state": "ok"
+        },
+        {
+          "action": "LLM answer",
+          "detail": "constrained source selection after free-text rejection · validated",
+          "state": "ok"
+        },
+        {
+          "action": "Cite evidence",
+          "detail": "4 authorized source passages",
+          "state": "ok"
+        }
+      ],
+      "latencyMs": 6921
+    }
+  ]
+}

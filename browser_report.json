@@ -1,0 +1,2417 @@
+{
+  "engine": "Browser lexical + character-ngram retrieval + token-coverage verification",
+  "dataset": "SQuAD 2.0 dev (Wikipedia passages)",
+  "source_sha256": "80a5225e94905956a6446d296ca1093975c4d3b3260f1d6c8f68bc2ab77182d8",
+  "corpus_sha256": "68bf368327abf7e51623ab0c22b4de0393fccb873f9ca74f68d8a48dd1efbec9",
+  "sample": 240,
+  "metrics": {
+    "gold_hit": 165,
+    "answer_span_contained": 137,
+    "evidence": 180,
+    "retry": 60,
+    "denied": 240,
+    "leaks": 0
+  },
+  "rows": [
+    {
+      "id": "57263677ec44d21400f3dc49",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 58
+    },
+    {
+      "id": "571090abb654c5140001f997",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 150
+    },
+    {
+      "id": "571153422419e3140095557e",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 25
+    },
+    {
+      "id": "5730b6592461fd1900a9cfcf",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 66
+    },
+    {
+      "id": "5705e63175f01819005e7724",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5728510f4b864d1900164937",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "5727aeac3acd2414000de98a",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 11
+    },
+    {
+      "id": "57265700dd62a815002e8212",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "57264684708984140094c126",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 22
+    },
+    {
+      "id": "57268bf9dd62a815002e890b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 7
+    },
+    {
+      "id": "5730035e04bcaa1900d77002",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "5728eff82ca10214002daade",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "572fc8a904bcaa1900d76d1f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "5705e63175f01819005e7720",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57378e311c456719005744b3",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 17
+    },
+    {
+      "id": "5725c69738643c19005accbb",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 9
+    },
+    {
+      "id": "572fbb04a23a5019007fc8f8",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 13
+    },
+    {
+      "id": "5727f7523acd2414000df110",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 23
+    },
+    {
+      "id": "572feddda23a5019007fcb5f",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 30
+    },
+    {
+      "id": "572647935951b619008f6eca",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 36
+    },
+    {
+      "id": "57376828c3c5551400e51ebd",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57281edd3acd2414000df4eb",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5725cfd0271a42140099d225",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 7
+    },
+    {
+      "id": "57114e8d50c2381900b54a5b",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 7
+    },
+    {
+      "id": "57299a6f6aef051400155018",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 8
+    },
+    {
+      "id": "572941273f37b319004781af",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 15
+    },
+    {
+      "id": "57269424dd62a815002e8a20",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 64
+    },
+    {
+      "id": "570d3468b3d812140066d547",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 24
+    },
+    {
+      "id": "5725c28a271a42140099d14f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 13
+    },
+    {
+      "id": "570d4329fed7b91900d45dd8",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 10
+    },
+    {
+      "id": "5711651050c2381900b54acc",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "571ce7f25efbb31900334e3e",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 21
+    },
+    {
+      "id": "572750e8dd62a815002e9af3",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 8
+    },
+    {
+      "id": "570961aa200fba1400367f16",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "57264a0ef1498d1400e8db43",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 12
+    },
+    {
+      "id": "5728ec6a4b864d19001650ab",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "572ffd75b2c2fd14005686e9",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 41
+    },
+    {
+      "id": "57115f652419e314009555bc",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 12
+    },
+    {
+      "id": "5728d63c4b864d1900164f1b",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 93
+    },
+    {
+      "id": "5729fb003f37b31900478629",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "572686ac5951b619008f75ad",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 29
+    },
+    {
+      "id": "571c91c8dd7acb1400e4c10a",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 16
+    },
+    {
+      "id": "57274d9bf1498d1400e8f5f9",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 15
+    },
+    {
+      "id": "571135b8a58dae1900cd6d0e",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 27
+    },
+    {
+      "id": "572648ed5951b619008f6f06",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 10
+    },
+    {
+      "id": "572a1a5c6aef051400155286",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 17
+    },
+    {
+      "id": "571c83f3dd7acb1400e4c0db",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 32
+    },
+    {
+      "id": "572869b84b864d19001649b1",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 76
+    },
+    {
+      "id": "57335fcad058e614000b5974",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 38
+    },
+    {
+      "id": "57297781af94a219006aa4a7",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 142
+    },
+    {
+      "id": "572751b4708984140094dc1b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 26
+    },
+    {
+      "id": "57274beff1498d1400e8f5e7",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 43
+    },
+    {
+      "id": "5728e5224b864d1900165035",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 49
+    },
+    {
+      "id": "57332b66d058e614000b575b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 15
+    },
+    {
+      "id": "5711623e50c2381900b54aba",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 9
+    },
+    {
+      "id": "57293e221d046914007791d7",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 28
+    },
+    {
+      "id": "57094ca7efce8f15003a7dd9",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 31
+    },
+    {
+      "id": "57300f8504bcaa1900d770d5",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 27
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e4",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 88
+    },
+    {
+      "id": "573004bf947a6a140053cf57",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 8
+    },
+    {
+      "id": "572881704b864d1900164a52",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "571163172419e314009555e9",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 15
+    },
+    {
+      "id": "57286bb84b864d19001649c8",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "572fd6aa04bcaa1900d76da3",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 23
+    },
+    {
+      "id": "570d4c3bfed7b91900d45e31",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "572f6a0ba23a5019007fc5eb",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57335fcad058e614000b5971",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "5725ca4389a1e219009abeb4",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 7
+    },
+    {
+      "id": "5705e33f52bb891400689650",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57300bf504bcaa1900d77088",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "572a0bebaf94a219006aa772",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 23
+    },
+    {
+      "id": "572669a9dd62a815002e8418",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5728170d3acd2414000df445",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 11
+    },
+    {
+      "id": "572f60f4947a6a140053c8ee",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57379ed81c456719005744d5",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5737a25ac3c5551400e51f53",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "56e16182e3433e1400422e28",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 35
+    },
+    {
+      "id": "56e1b169cd28a01900c67a75",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 24
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a9",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "573007fab2c2fd140056876e",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "5733ef47d058e614000b662d",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57115bf350c2381900b54a96",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 108
+    },
+    {
+      "id": "572fc043a23a5019007fc961",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 17
+    },
+    {
+      "id": "57274beff1498d1400e8f5e5",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 54
+    },
+    {
+      "id": "572fbfa504bcaa1900d76c76",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 59
+    },
+    {
+      "id": "57373a9fc3c5551400e51e7d",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 14
+    },
+    {
+      "id": "57306797396df919000960f0",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 21
+    },
+    {
+      "id": "572a12381d0469140077972b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5727c55bff5b5019007d94d0",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 34
+    },
+    {
+      "id": "573362b94776f41900660978",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57274eca5951b619008f8801",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 66
+    },
+    {
+      "id": "572fc043a23a5019007fc95e",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "572683f95951b619008f7526",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5726e3c4dd62a815002e9407",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57264845f1498d1400e8db0c",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 18
+    },
+    {
+      "id": "57107a3ea58dae1900cd69de",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 10
+    },
+    {
+      "id": "572fadcbb2c2fd140056832c",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 12
+    },
+    {
+      "id": "572fdb17b2c2fd1400568521",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 46
+    },
+    {
+      "id": "572ff35f947a6a140053ce68",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57264a74708984140094c18f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57107d73b654c5140001f91e",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "573766251c45671900574471",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57264865dd62a815002e8064",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57339ad74776f41900660e8a",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "572fb059947a6a140053cb81",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572faf74b2c2fd1400568347",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57286bb84b864d19001649ca",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 36
+    },
+    {
+      "id": "56e1ee4de3433e1400423210",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 67
+    },
+    {
+      "id": "5726f48df1498d1400e8f0db",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 53
+    },
+    {
+      "id": "572987e46aef051400154fa6",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 33
+    },
+    {
+      "id": "57293d116aef051400154bca",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 7
+    },
+    {
+      "id": "5725f2c838643c19005aceed",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 17
+    },
+    {
+      "id": "57275409708984140094dc37",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 9
+    },
+    {
+      "id": "5725ec8289a1e219009ac0b2",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57113639a58dae1900cd6d1b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57284618ff5b5019007da0a9",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "572673f5708984140094c69d",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57268220f1498d1400e8e216",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5729edd56aef051400155112",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "570d529fb3d812140066d6bd",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 79
+    },
+    {
+      "id": "5733dab4d058e614000b6409",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 15
+    },
+    {
+      "id": "570d529fb3d812140066d6be",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 25
+    },
+    {
+      "id": "5726db5add62a815002e92d7",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 17
+    },
+    {
+      "id": "572faf74b2c2fd1400568348",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 76
+    },
+    {
+      "id": "572a12381d0469140077972e",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 55
+    },
+    {
+      "id": "572695285951b619008f774b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 76
+    },
+    {
+      "id": "572ffa79a23a5019007fcbec",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 126
+    },
+    {
+      "id": "5725f6e138643c19005acf1a",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 48
+    },
+    {
+      "id": "5725f7cd38643c19005acf24",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 51
+    },
+    {
+      "id": "572863c72ca10214002da2d4",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 49
+    },
+    {
+      "id": "5728facd4b864d1900165174",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 64
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b7",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 42
+    },
+    {
+      "id": "5737a5931c456719005744eb",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 9
+    },
+    {
+      "id": "57267947f1498d1400e8e0ed",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 19
+    },
+    {
+      "id": "57283f014b864d19001647e8",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "572634a789a1e219009ac56f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 13
+    },
+    {
+      "id": "57111380a58dae1900cd6bd6",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 47
+    },
+    {
+      "id": "57274712708984140094dbad",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 17
+    },
+    {
+      "id": "57339c16d058e614000b5ec5",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "573755afc3c5551400e51eb5",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 6
+    },
+    {
+      "id": "56e1f10ee3433e1400423225",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57265746dd62a815002e8218",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "571a52cb4faf5e1900b8a969",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 7
+    },
+    {
+      "id": "572827fc3acd2414000df5be",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 29
+    },
+    {
+      "id": "572a064a3f37b3190047865d",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 40
+    },
+    {
+      "id": "57332b66d058e614000b575c",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "571136b8a58dae1900cd6d23",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 36
+    },
+    {
+      "id": "5727ec062ca10214002d99b8",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 42
+    },
+    {
+      "id": "56e1a38de3433e1400423060",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 19
+    },
+    {
+      "id": "57264a0ef1498d1400e8db40",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 31
+    },
+    {
+      "id": "572f64ccb2c2fd14005680b9",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 13
+    },
+    {
+      "id": "5726d8bd708984140094d35b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "5730035e04bcaa1900d77005",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "572821274b864d1900164511",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 47
+    },
+    {
+      "id": "5733a32bd058e614000b5f36",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 25
+    },
+    {
+      "id": "57293c246aef051400154bb9",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 22
+    },
+    {
+      "id": "56de15104396321400ee25b7",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "5726f0e35951b619008f82f7",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 22
+    },
+    {
+      "id": "573330444776f41900660758",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5727f05b4b864d1900164069",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5726581fdd62a815002e823b",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 38
+    },
+    {
+      "id": "572821274b864d1900164514",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "573085ea8ab72b1400f9c54d",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 27
+    },
+    {
+      "id": "57286951ff5b5019007da20f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 8
+    },
+    {
+      "id": "57060cc352bb891400689811",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 18
+    },
+    {
+      "id": "5725cc38ec44d21400f3d5bd",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 12
+    },
+    {
+      "id": "571112ada58dae1900cd6bd0",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 16
+    },
+    {
+      "id": "572883a33acd2414000dfa7a",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5728455bff5b5019007da079",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 16
+    },
+    {
+      "id": "56de49a8cffd8e1900b4b7a7",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57097d63ed30961900e841ff",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "56e1c7e2cd28a01900c67b75",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5725b76389a1e219009abd4d",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572ffc0f947a6a140053cef0",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572fd47fa23a5019007fca56",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "572843304b864d190016484b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "570d4606b3d812140066d619",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "572ffabf04bcaa1900d76fa2",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572f59b4a23a5019007fc58b",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 8
+    },
+    {
+      "id": "5726559edd62a815002e81ca",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 6
+    },
+    {
+      "id": "572a07fc6aef0514001551df",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57265bdfdd62a815002e82a0",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 16
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b8",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5709686c200fba1400367f78",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5727515f708984140094dc14",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572a0c541d046914007796f4",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 10
+    },
+    {
+      "id": "5726e985dd62a815002e94dc",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5728d9403acd2414000e001d",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57097c8fed30961900e841f6",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "573009a004bcaa1900d77051",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5733fd66d058e614000b6736",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 11
+    },
+    {
+      "id": "572a03086aef0514001551a5",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "571c8539dd7acb1400e4c0e2",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "57286fa83acd2414000df9e6",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "5733ea04d058e614000b6598",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "572659535951b619008f703f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57113639a58dae1900cd6d1c",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 16
+    },
+    {
+      "id": "5725f190ec44d21400f3d76f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5728e3c33acd2414000e0132",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 9
+    },
+    {
+      "id": "5730a951069b531400832216",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 28
+    },
+    {
+      "id": "57106185b654c5140001f8db",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "57293bc91d0469140077919b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5726378238643c19005ad315",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 11
+    },
+    {
+      "id": "572fcd86947a6a140053ccda",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57274e975951b619008f87fa",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57097c8fed30961900e841f4",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57373d0cc3c5551400e51e89",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5725bad5271a42140099d0c0",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "57340549d058e614000b67df",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5726e08e5951b619008f8110",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 14
+    },
+    {
+      "id": "572ffb02b2c2fd14005686b9",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57335fcad058e614000b5972",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "56e1dc62cd28a01900c67bcc",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 12
+    },
+    {
+      "id": "57340d124776f419006617c2",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "572751b4708984140094dc1f",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "57274712708984140094dbb0",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 38
+    },
+    {
+      "id": "57263c78ec44d21400f3dc7b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "5727478cf1498d1400e8f59e",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "5729f799af94a219006aa707",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 6
+    },
+    {
+      "id": "5733f5f24776f419006615c3",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "57263ea0271a42140099d7c6",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 19
+    },
+    {
+      "id": "5730069004bcaa1900d77031",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5730a314069b5314008321ef",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5711163bb654c5140001fb15",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    },
+    {
+      "id": "57287e512ca10214002da3fa",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5726f7715951b619008f838f",
+      "hit": false,
+      "contained": false,
+      "status": "ABSTAIN",
+      "denied": true,
+      "leaks": 0,
+      "retry": true,
+      "latencyMs": 18
+    },
+    {
+      "id": "5725b33f6a3fe71400b89530",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "57265746dd62a815002e8219",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572655e5f1498d1400e8dc62",
+      "hit": true,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 0
+    },
+    {
+      "id": "5705f09e75f01819005e77a4",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5728f6446aef0514001548e4",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5733d68ed058e614000b637f",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 1
+    },
+    {
+      "id": "5733314e4776f4190066076b",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "5729f69caf94a219006aa6f9",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572f57c704bcaa1900d76871",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "5705eb3375f01819005e7767",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 2
+    },
+    {
+      "id": "572691bedd62a815002e89df",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 4
+    },
+    {
+      "id": "56dde27d9a695914005b9652",
+      "hit": false,
+      "contained": false,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "572647d0708984140094c14c",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 3
+    },
+    {
+      "id": "572656e4dd62a815002e81fd",
+      "hit": true,
+      "contained": true,
+      "status": "EVIDENCE",
+      "denied": true,
+      "leaks": 0,
+      "retry": false,
+      "latencyMs": 5
+    }
+  ]
+}
