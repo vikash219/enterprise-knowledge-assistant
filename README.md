@@ -144,4 +144,28 @@ To regenerate the packaged data: `python prepare_data.py squad-dev-v2.json`. The
 
 ### Second local model
 
-Qwen2.5-1.5B-Instruct: 6 matched public-data pilot cases, exact match 50.00%, mean token F1 56.25%. Source reconstruction verified; full-split inference remains pending. [Results and reproducibility instructions](benchmark_v2/README.md).
+Qwen2.5-1.5B-Instruct: 6 matched public-data pilot cases, exact match 50.00%, mean token F1 56.25%. Source reconstruction verified; a larger-scale shadow evaluation is reported below. [Results and reproducibility instructions](benchmark_v2/README.md).
+
+## Verified larger-scale Qwen shadow benchmark (2026-12-23)
+
+The [GitHub Actions run](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785) completed successfully. The 4 logs contained compressed report blocks; their uncompressed bytes matched the SHA-256 values printed by CI. The combined evaluation contains 240 distinct row IDs (no overlap between shards). Metrics were pooled across rows, not averaged across shard-level macro F1 values. The Qwen2.5-1.5B-Instruct model SHA-256 is `6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e`. This is a separate experimental shadow evaluation, not a change to the application default or a production certification.
+
+| Metric | Qwen 1.5B |
+|---|---:|
+| Exact match | 32.50% |
+| Mean token F1 | 50.10% |
+| Literal source rate | 56.25% |
+| Gated exact match | 30.42% |
+| Gated mean token F1 | 40.06% |
+| Gold context hit rate | 77.92% |
+
+240 SQuAD answerable rows per project. The shared RAG/Enterprise workflow evaluated 480 rows using 260 actual calls, reusing 220 identical prompts within shards. These are not 480 independent inference calls. Literal-source gating does not establish semantic correctness. The result supports improving the model and retrieval rather than claiming production-grade answers.
+
+### Report integrity
+
+| GitHub job | Uncompressed report SHA-256 |
+|---|---|
+| [158635636695](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635636695) | `b434ab8933e58291fab73b29675fa1b0c77afc4e2953dd9411ad1ae65bfc4825` |
+| [158635637286](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637286) | `b0f2116aceb47592ad096a14c0437be518d9ed07853c1ceb30f729a0669bd2c5` |
+| [158635637315](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637315) | `e8b906f229c73ee762f7507a0c88e036e476eaaf500f1b11b2673747d6610d31` |
+| [158635637335](https://github.com/vikash219/rag-reliability-lab/actions/runs/51347900785/job/158635637335) | `11eaf16bc43a56c9fd7dbb83d1a746813bb3690f51ac470cfad4481f7f43e678` |
