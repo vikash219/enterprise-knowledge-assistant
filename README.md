@@ -137,3 +137,7 @@ To regenerate the packaged data: `python prepare_data.py squad-dev-v2.json`. The
 - `benchmark.html`, benchmark scripts, JSON reports, test files: evaluation and verification
 
 **Security boundary:** All browser corpus data is public and downloadable. Demo roles do not secure real confidential content. A real deployment requires identity authentication, trusted server-side authorization and tenant isolation, production monitoring and calibrated evaluation.
+
+## Reproducible local LLM pilot
+
+[Benchmark v2 — public data, model hash, runnable code, and actual results](benchmark_v2/README.md). 6 inference cases: LLM 0.00% exact match; 12.13% mean token F1. Experimental evidence only; existing benchmark results and application behavior are unchanged.
