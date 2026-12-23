@@ -59,3 +59,9 @@ python verify_models.py enterprise-qwen15-report.json rerun15/enterprise-report.
 ```
 
 For a full benchmark, use the same source flags as the earlier prepare command but with `prepare_extended.py --full --output full_inputs`. Run `python run_extended.py --model inputs/model15.gguf --threads 4 --data-dir full_inputs --all-qa --offset 0 --limit 100 --output-dir chunk000 enterprise`, then repeat at offsets 100, 200, etc., each with a unique output directory. Set the final chunk limit to the remaining count. Combine the chunk files using `python combine_reports.py --expected N --output whole-report.json chunk*/enterprise-report.json`, where N is the eligible case count (not corpus-document count). Verify using `python verify_models.py whole-report.json`. A long CPU run can take hours. Full-split chunk execution has not been independently completed yet.
+
+## Full indexed retrieval evaluation
+
+240/240 answerable queries, exact indexed BM25, same scoring equation as the lexical reference. Hit@1 **77.92%**, hit@5 **94.17%** (role-filtered corpus). Ten small-corpus top-five parity checks and six recorded pilot top-one checks passed. [Full retrieval rows](enterprise-retrieval-full.json). This is retrieval only, not generation accuracy. Reproduce: `python full_retrieval.py enterprise --data-dir full_inputs --pilot-report enterprise-qwen15-report.json --output retrieval-full-rerun.json`.
+
+A shared resumable generation runner is available: `shared_qa.py` takes both full retrieval reports and uses a Qwen2.5 1.5B local model. It reuses only identical question/source prompts across the two scopes and records inference provenance; no external tools or actions are executed. Full generation results pending.
